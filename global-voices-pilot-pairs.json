@@ -1,0 +1,947 @@
+[
+  {
+    "year": "2010",
+    "region": "Middle East & North Africa",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2010/01/04/uae-burj-dubai-opens-with-twitter-fanfare/",
+    "male": "https://globalvoices.org/2010/01/04/featured-author-layal-al-khatib/"
+  },
+  {
+    "year": "2008",
+    "region": "Latin America",
+    "topic": "Elections",
+    "female": "https://globalvoices.org/2008/01/14/worldobama/",
+    "male": "https://globalvoices.org/2008/01/17/bolivia-blogger-named-to-national-electoral-court/"
+  },
+  {
+    "year": "2010",
+    "region": "South Africa",
+    "topic": "Sport",
+    "female": "https://globalvoices.org/2010/06/11/arab-world-where-the-streets-are-quiet-during-football-games/",
+    "male": "https://globalvoices.org/2010/06/14/south-africa-the-vuvuzela-world-cup-debate/"
+  },
+  {
+    "year": "2007",
+    "region": "Middle East & North Africa",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2007/10/09/arabeyes-moroccan-blogger-lashes-out-at-gulf-arabs/",
+    "male": "https://globalvoices.org/2007/10/04/bolivia-visit-by-iranian-president-and-global-reactions/"
+  },
+  {
+    "year": "2008",
+    "region": "Latin America",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2008/03/16/blogger-of-the-week-renata-avila-pinto/",
+    "male": "https://globalvoices.org/2008/03/10/bolivia-twittbo-twitter-community/"
+  },
+  {
+    "year": "2008",
+    "region": "North America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2008/10/15/arabeyes-mickey-mouse-must-dieor-maybe-not/",
+    "male": "https://globalvoices.org/2008/10/27/chile-the-1985-meeting-between-mccain-and-pinochet/"
+  },
+  {
+    "year": "2013",
+    "region": "Middle East & North Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2013/10/23/video-saudi-girls-blamed-for-being-attacked-outside-mall/",
+    "male": "https://globalvoices.org/2013/11/12/global-voices-meetup-in-cairo-egypt/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2009/10/13/arab-american-blogger-leila-abu-saba-mourned/",
+    "male": "https://globalvoices.org/2009/08/31/usa-mexico-astronaut-jose-hernandez-twittering-from-space/"
+  },
+  {
+    "year": "2010",
+    "region": "Middle East & North Africa",
+    "topic": "Arts & Culture",
+    "female": "https://globalvoices.org/2010/03/14/bahrain-ferrari-fans-rejoice-as-alonso-wins-bahrain-grand-prix/",
+    "male": "https://globalvoices.org/2010/03/13/the-balkans-byzantine-nostalgia/"
+  },
+  {
+    "year": "2012",
+    "region": "North America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2012/03/16/arab-world-hands-off-clooney/",
+    "male": "https://globalvoices.org/2012/03/15/macedonia-fuel-prices-continue-to-rise/"
+  },
+  {
+    "year": "2012",
+    "region": "Middle East & North Africa",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2012/09/17/sudan-why-was-the-german-embassy-in-khartoum-burned/",
+    "male": "https://globalvoices.org/2012/09/16/syria-reflections-from-the-balkans/"
+  },
+  {
+    "year": "2011",
+    "region": "Middle East & North Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2011/12/04/syria-free-razan-ghazzawi/",
+    "male": "https://globalvoices.org/2011/12/06/macedonia-is-skopje-really-the-most-polluted-city-in-the-world/"
+  },
+  {
+    "year": "2015",
+    "region": "Middle East & North Africa",
+    "topic": "Breaking News",
+    "female": "https://globalvoices.org/2015/06/20/wikileaks-to-publish-500000-leaked-documents-the-saudi-government-doesnt-want-its-citizens-to-see/",
+    "male": "https://globalvoices.org/2015/06/22/macedonian-activist-ends-hunger-strike-for-migrant-rights/"
+  },
+  {
+    "year": "2011",
+    "region": "North America",
+    "topic": "Ideas",
+    "female": "https://globalvoices.org/2011/10/06/arab-world-rip-steve-jobs/",
+    "male": "https://globalvoices.org/2011/10/13/usa-legendary-computer-scientist-dennis-ritchie-has-died/"
+  },
+  {
+    "year": "2011",
+    "region": "Middle East & North Africa",
+    "topic": "Digital Activism",
+    "female": "https://globalvoices.org/2011/03/26/syria-egyptian-american-tweep-accused-of-spying/",
+    "male": "https://globalvoices.org/2011/04/08/global-voices-at-the-6th-annual-bob-awards/"
+  },
+  {
+    "year": "2015",
+    "region": "Syria",
+    "topic": "War & Conflict",
+    "female": "https://globalvoices.org/2015/05/31/syrian-antiques-on-sale-on-facebook/",
+    "male": "https://globalvoices.org/2015/06/15/human-rights-activist-begins-hunger-strike-for-migrants-in-front-of-macedonian-parliament/"
+  },
+  {
+    "year": "2013",
+    "region": "Syria",
+    "topic": "War & Conflict",
+    "female": "https://globalvoices.org/2013/09/10/humour-potential-targets-in-the-strike-on-syria/",
+    "male": "https://globalvoices.org/2013/09/12/how-russians-read-putins-nyt-op-ed-on-syria/"
+  },
+  {
+    "year": "2014",
+    "region": "Iraq",
+    "topic": "War & Conflict",
+    "female": "https://globalvoices.org/2014/06/14/social-media-sites-unblocked-in-iraq-but-is-worst-yet-to-come/",
+    "male": "https://globalvoices.org/2014/06/26/russia-iraq-ukraine-usa-propaganda-twitter/"
+  },
+  {
+    "year": "2015",
+    "region": "Egypt",
+    "topic": "Breaking News",
+    "female": "https://globalvoices.org/2015/10/27/free-alaa-campaign-takes-social-media-by-storm-on-the-first-anniversary-of-his-imprisonment/",
+    "male": "https://globalvoices.org/2015/11/08/russias-most-popular-social-network-just-sent-20000-users-a-private-message-from-the-russian-government/"
+  },
+  {
+    "year": "2015",
+    "region": "Syria",
+    "topic": "War & Conflict",
+    "female": "https://globalvoices.org/2015/09/02/xenophobia-faces-the-plight-of-a-syrian-refugee-planning-his-escape-to-europe/",
+    "male": "https://globalvoices.org/2015/09/16/russia-this-is-how-chechnya-deals-with-isis-recruiters/"
+  },
+  {
+    "year": "2015",
+    "region": "Middle East & North Africa",
+    "topic": "War & Conflict",
+    "female": "https://globalvoices.org/2015/09/14/egypt-kills-12-people-including-eight-mexican-tourists-and-then-makes-excuses-for-it/",
+    "male": "https://globalvoices.org/2015/10/07/one-of-the-russian-internets-founding-fathers-wants-to-erase-syria-from-the-map-and-heres-why-the-us-is-being-blamed/"
+  },
+  {
+    "year": "2015",
+    "region": "Turkey",
+    "topic": "War & Conflict",
+    "female": "https://globalvoices.org/2015/12/28/syrian-filmmaker-naji-jerf-killed-in-turkey-after-exposing-isis-crimes-in-aleppo/",
+    "male": "https://globalvoices.org/2015/11/25/welcome-to-the-standwithrussia-movement/"
+  },
+  {
+    "year": "2013",
+    "region": "U.S.A.",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2013/04/05/north-korea-nuclear-threats-draws-arab-laughs/",
+    "male": "https://globalvoices.org/2013/06/18/vladimir-putin-lord-of-the-super-bowl-rings/"
+  },
+  {
+    "year": "2012",
+    "region": "U.S.A.",
+    "topic": "Protest",
+    "female": "https://globalvoices.org/2012/09/12/arab-world-outrage-over-killing-of-us-ambassador-in-benghazi-attack/",
+    "male": "https://globalvoices.org/2012/06/17/russia-interview-with-jesse-heath-of-the-russia-monitor/"
+  },
+  {
+    "year": "2011",
+    "region": "Egypt",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2011/02/03/egypt-five-killed-in-tahrir-square-as-egyptians-day-10-protests-begin/",
+    "male": "https://globalvoices.org/2011/02/03/southeast-asia-reactions-to-egypt-protests/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2009/02/19/egypt-ayman-nour-released/",
+    "male": "https://globalvoices.org/2009/02/20/clinton-visits-indonesia/"
+  },
+  {
+    "year": "2010",
+    "region": "Israel",
+    "topic": "Human Rights",
+    "female": "https://globalvoices.org/2010/05/31/mena-rage-after-israel-attacks-gaza-bound-flotilla/",
+    "male": "https://globalvoices.org/2010/06/01/malaysia-reactions-to-flotilla-attack-by-israel/"
+  },
+  {
+    "year": "2006",
+    "region": "East Asia",
+    "topic": "Governance",
+    "female": "https://globalvoices.org/2006/12/04/arabisc-asian-games-democracy-and-models/",
+    "male": "https://globalvoices.org/2006/12/07/philippines-a-new-constitution-next-week/"
+  },
+  {
+    "year": "2009",
+    "region": "Palestine",
+    "topic": "Digital Activism",
+    "female": "https://globalvoices.org/2009/01/13/arab-world-phoning-gaza-and-the-tech-war-on-israel/",
+    "male": "https://globalvoices.org/2009/01/10/malaysia-campaign-to-boycott-us-goods/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/03/08/mena-clinton-does-the-middle-east/",
+    "male": "https://globalvoices.org/2009/03/13/global-recession-and-its-discontents/"
+  },
+  {
+    "year": "2009",
+    "region": "Middle East & North Africa",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/04/09/egypt-stranded-palestinian-mother-tweets-ordeal-from-cairo-airport/",
+    "male": "https://globalvoices.org/2009/04/04/global-job-losses-and-returning-migrant-workers/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/04/11/palestine-gaza-mom-back-in-the-us/",
+    "male": "https://globalvoices.org/2009/04/18/global-recession-the-world-is-talking-are-we-listening/"
+  },
+  {
+    "year": "2011",
+    "region": "Sudan",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2011/01/09/arab-world-stop-crying-over-sudan/",
+    "male": "https://globalvoices.org/2011/01/09/sudan-southern-sudan-independence-referendum-2011-on-twitter/"
+  },
+  {
+    "year": "2011",
+    "region": "Middle East & North Africa",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2011/02/03/egypt-the-arrest-of-sandmonkey/",
+    "male": "https://globalvoices.org/2011/02/03/africa-will-there-be-jasmine-revolution-in-sub-saharan-africa/"
+  },
+  {
+    "year": "2011",
+    "region": "Sub-Saharan Africa",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2011/02/26/mauritania-pro-democracy-protests-break-out-in-nouakchott/",
+    "male": "https://globalvoices.org/2011/02/26/cameroon-police-use-brute-force-against-protesters/"
+  },
+  {
+    "year": "2012",
+    "region": "Sub-Saharan Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/07/11/sudan-blogger-recounts-three-days-of-interrogation/",
+    "male": "https://globalvoices.org/2012/07/11/south-sudan-one-year-after-becoming-worlds-newest-nation/"
+  },
+  {
+    "year": "2010",
+    "region": "North America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2010/11/29/middle-east-the-not-so-secret-us-embassy-secret-cables/",
+    "male": "https://globalvoices.org/2010/11/30/africa-cablegate-does-the-us-care-about-africa-this-much/"
+  },
+  {
+    "year": "2011",
+    "region": "Sudan",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2011/02/01/arab-world-a-revolution-time-table/",
+    "male": "https://globalvoices.org/2011/01/31/sudan-tweeting-sudanjan30/"
+  },
+  {
+    "year": "2012",
+    "region": "Sub-Saharan Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/06/22/sudan-netizens-verify-internet-blackout-rumours/",
+    "male": "https://globalvoices.org/2012/06/21/somalia-deep-divisions-over-new-constitution/"
+  },
+  {
+    "year": "2012",
+    "region": "Sub-Saharan Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/06/23/sudan-police-denies-use-of-bullets-all-injuries-are-imaginary/",
+    "male": "https://globalvoices.org/2012/06/24/kenya-human-wildlife-conflict-in-urban-jungle/"
+  },
+  {
+    "year": "2008",
+    "region": "Latin America",
+    "topic": "Elections",
+    "female": "https://globalvoices.org/2008/01/03/caribbean-2007-the-year-of-elections/",
+    "male": "https://globalvoices.org/2008/01/03/americas-a-look-back-at-global-voices-part-i/"
+  },
+  {
+    "year": "2009",
+    "region": "Latin America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2009/01/21/caribbean-obamas-day/",
+    "male": "https://globalvoices.org/2009/01/22/bolivia-the-situation-after-the-referendum/"
+  },
+  {
+    "year": "2011",
+    "region": "Latin America",
+    "topic": "Protest",
+    "female": "https://globalvoices.org/2011/07/19/cuba-defending-las-damas/",
+    "male": "https://globalvoices.org/2011/07/18/bolivia-new-road-threatens-indigenous-territory-isiboro-secure/"
+  },
+  {
+    "year": "2007",
+    "region": "Latin America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2007/12/17/caribbean-a-more-violent-world/",
+    "male": "https://globalvoices.org/2007/12/19/bolivia-two-regions-two-documents/"
+  },
+  {
+    "year": "2008",
+    "region": "Latin America",
+    "topic": "Environment",
+    "female": "https://globalvoices.org/2008/04/30/caribbean-food-shortages/",
+    "male": "https://globalvoices.org/2008/05/02/americas-insufficient-actions-and-solutions-for-food-crisis/"
+  },
+  {
+    "year": "2009",
+    "region": "Latin America",
+    "topic": "Breaking News",
+    "female": "https://globalvoices.org/2009/04/17/caribbean-5th-summit-begins/",
+    "male": "https://globalvoices.org/2009/04/19/bolivia-piecing-together-the-life-of-an-accused-terrorist/"
+  },
+  {
+    "year": "2008",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2008/12/23/a-caribbean-christmas/",
+    "male": "https://globalvoices.org/2008/12/26/americas-a-look-back-at-2008/"
+  },
+  {
+    "year": "2009",
+    "region": "Latin America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2009/01/12/cuba-spain-cuba-the-embargo/",
+    "male": "https://globalvoices.org/2009/01/15/bolivia-convincing-others-to-vote-no-on-new-constitution/"
+  },
+  {
+    "year": "2015",
+    "region": "U.S.A.",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2015/05/01/baltimore-riots-remind-caribbean-diaspora-that-black-lives-matter/",
+    "male": "https://globalvoices.org/2015/03/23/macedonia-whats-it-like-to-confirm-youve-been-a-state-surveillance-subject/"
+  },
+  {
+    "year": "2009",
+    "region": "Western Europe",
+    "topic": "Media & Journalism",
+    "female": "https://globalvoices.org/2009/05/27/caribbean-uk-padel-resigns-from-oxford-post/",
+    "male": "https://globalvoices.org/2009/04/16/macedonia-alexander-the-great-as-media-bait/"
+  },
+  {
+    "year": "2010",
+    "region": "North America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2010/03/12/haiti-two-months-later/",
+    "male": "https://globalvoices.org/2010/05/14/macedonia-bloggers-celebrate-1945-victory-over-fascism/"
+  },
+  {
+    "year": "2009",
+    "region": "Caribbean",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/03/19/barbados-attack-victim-succumbs-to-injuries/",
+    "male": "https://globalvoices.org/2009/03/18/global-bubbles-bailouts-and-stimulus-plans/"
+  },
+  {
+    "year": "2008",
+    "region": "North America",
+    "topic": "Elections",
+    "female": "https://globalvoices.org/2008/12/23/caribbean-2008-in-review/",
+    "male": "https://globalvoices.org/2008/12/26/southeast-asia-newsmakers-of-2008/"
+  },
+  {
+    "year": "2008",
+    "region": "North America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2008/11/10/cuba-hurricane-paloma/",
+    "male": "https://globalvoices.org/2008/11/05/southeast-asia-celebrates-obama%e2%80%99s-victory/"
+  },
+  {
+    "year": "2009",
+    "region": "Latin America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/03/19/cuba-six-years-after-black-spring/",
+    "male": "https://globalvoices.org/2009/03/27/global-recession-survey-survival-tips-and-business-opportunities/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "Economics & Business",
+    "female": "https://globalvoices.org/2009/02/18/caribbean-usa-stanford-charged-with-fraud/",
+    "male": "https://globalvoices.org/2009/02/02/%e2%80%9cobama%e2%80%9d-gets-a-tummy-ache-while-visiting-manila/"
+  },
+  {
+    "year": "2008",
+    "region": "North America",
+    "topic": "Elections",
+    "female": "https://globalvoices.org/2008/10/30/cuba-usa-voting-on-the-embargo/",
+    "male": "https://globalvoices.org/2008/10/13/southeast-asia-views-on-us-elections-and-politics/"
+  },
+  {
+    "year": "2008",
+    "region": "North America",
+    "topic": "Media & Journalism",
+    "female": "https://globalvoices.org/2008/09/08/guyana-the-other-side-of-the-akon-story/",
+    "male": "https://globalvoices.org/2008/10/09/indonesia-views-on-the-us-financial-crisis/"
+  },
+  {
+    "year": "2008",
+    "region": "North America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2008/11/10/trinidad-tobago-radio-raid-reactions/",
+    "male": "https://globalvoices.org/2008/11/04/kenya-morality-obama-and-kenya/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "History",
+    "female": "https://globalvoices.org/2009/01/02/cuba-the-revolution-50-years-after/",
+    "male": "https://globalvoices.org/2009/01/21/african-blogosphere-on-obamas-inauguration/"
+  },
+  {
+    "year": "2009",
+    "region": "North America",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/06/22/bermuda-no-confidence-motion-thwarted/",
+    "male": "https://globalvoices.org/2009/07/12/ghana-bloggers-react-to-obamas-speech-in-ghana/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "History",
+    "female": "https://globalvoices.org/2010/03/23/usa-in-census-only-some-races-count/",
+    "male": "https://globalvoices.org/2010/03/24/el-salvador-30th-anniversary-of-assassination-of-oscar-romero/"
+  },
+  {
+    "year": "2009",
+    "region": "Sub-Saharan Africa",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2009/12/09/arab-bloggers-workshop-twitter-reflections-on-day-one/",
+    "male": "https://globalvoices.org/2009/12/07/featured-author-mac-jordan-holdbrookes-degadjor/"
+  },
+  {
+    "year": "2008",
+    "region": "Spain",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2008/10/27/morocco-barca-fan-sentenced-for-superlative-statement/",
+    "male": "https://globalvoices.org/2008/10/30/ibero-america-campus-party-in-el-salvador/"
+  },
+  {
+    "year": "2010",
+    "region": "Sub-Saharan Africa",
+    "topic": "Sport",
+    "female": "https://globalvoices.org/2010/07/07/global-paul-the-german-octopus-calls-another-match/",
+    "male": "https://globalvoices.org/2010/07/01/watch-the-world-cup-with-global-voices-live-chat-for-uruguay-vs-ghana/"
+  },
+  {
+    "year": "2009",
+    "region": "Middle East & North Africa",
+    "topic": "Women & Gender",
+    "female": "https://globalvoices.org/2009/12/01/arab-world-reactions-to-the-swiss-ban-on-minarets/",
+    "male": "https://globalvoices.org/2009/12/09/featured-author-eman-abdelrahman/"
+  },
+  {
+    "year": "2007",
+    "region": "Latin America",
+    "topic": "Arts & Culture",
+    "female": "https://globalvoices.org/2007/07/16/world-ponders-the-7-new-wonders/",
+    "male": "https://globalvoices.org/2007/06/25/bolivia-the-coldest-night-of-the-year/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "Arts & Culture",
+    "female": "https://globalvoices.org/2010/03/12/global-voices-authors-speak-out-against-censorship/",
+    "male": "https://globalvoices.org/2010/04/03/guatemala-the-colorful-sights-of-holy-week/"
+  },
+  {
+    "year": "2009",
+    "region": "Latin America",
+    "topic": "Human Rights",
+    "female": "https://globalvoices.org/2009/12/27/global-tweeting-for-gaza/",
+    "male": "https://globalvoices.org/2009/12/04/guatemala-breaking-down-the-doors-of-brothels/"
+  },
+  {
+    "year": "2010",
+    "region": "Eastern & Central Europe",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2010/06/03/global-protests-in-support-of-the-freedom-flotilla-continue/",
+    "male": "https://globalvoices.org/2010/06/03/macedonia-legislative-changes-raise-privacy-concerns/"
+  },
+  {
+    "year": "2010",
+    "region": "United Kingdom",
+    "topic": "Sport",
+    "female": "https://globalvoices.org/2010/06/14/global-tweeting-the-usaengland-match/",
+    "male": "https://globalvoices.org/2010/06/13/macedonia-gender-aspects-of-the-football-world-cup/"
+  },
+  {
+    "year": "2008",
+    "region": "Western Europe",
+    "topic": "History",
+    "female": "https://globalvoices.org/2008/04/22/us-papal-visit-the-world-reacts/",
+    "male": "https://globalvoices.org/2008/04/09/macedonia-bloggers-discuss-nato-summit-and-greece/"
+  },
+  {
+    "year": "2010",
+    "region": "North America",
+    "topic": "Women & Gender",
+    "female": "https://globalvoices.org/2010/04/16/usa-lesbian-student-sent-to-fake-prom-in-mississippi/",
+    "male": "https://globalvoices.org/2010/05/01/the-balkans-online-hit-song-highlights-the-diaspora-state-of-mind/"
+  },
+  {
+    "year": "2008",
+    "region": "Eastern & Central Europe",
+    "topic": "Freedom of Speech",
+    "female": "https://globalvoices.org/2008/06/28/gv-summit-day-one-a-success/",
+    "male": "https://globalvoices.org/2008/07/18/macedonia-traditional-media-demonize-gamers/"
+  },
+  {
+    "year": "2010",
+    "region": "Western Europe",
+    "topic": "Humor",
+    "female": "https://globalvoices.org/2010/08/12/global-ramadan-memes/",
+    "male": "https://globalvoices.org/2010/09/08/macedonia-bronze-lions-accountability-transparency/"
+  },
+  {
+    "year": "2008",
+    "region": "Western Europe",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2008/06/15/blogger-of-the-week-solana-larsen/",
+    "male": "https://globalvoices.org/2008/05/15/macedonia-bloggers-emphasize-need-for-open-communication-with-greece/"
+  },
+  {
+    "year": "2010",
+    "region": "North America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2010/09/07/canada-the-disappearance-of-native-women/",
+    "male": "https://globalvoices.org/2010/07/14/macedonia-the-curse-of-bipartisanship/"
+  },
+  {
+    "year": "2014",
+    "region": "North America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2014/03/18/is-there-anything-more-public-than-twitter/",
+    "male": "https://globalvoices.org/2014/03/21/do-us-sanctions-against-putins-cronies-fuel-russian-patriotism/"
+  },
+  {
+    "year": "2015",
+    "region": "U.S.A.",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2015/02/20/your-mobile-privacy-is-under-threat-because-of-us-and-uk-spies/",
+    "male": "https://globalvoices.org/2015/02/05/barack-obama-and-russias-puppet-assassin/"
+  },
+  {
+    "year": "2010",
+    "region": "East Asia",
+    "topic": "Human Rights",
+    "female": "https://globalvoices.org/2010/06/05/global-rachel-corrie-immortalized-with-ships-mission/",
+    "male": "https://globalvoices.org/2010/06/05/singapore-pink-dot-2010/"
+  },
+  {
+    "year": "2012",
+    "region": "East Asia",
+    "topic": "Freedom of Speech",
+    "female": "https://globalvoices.org/2012/02/12/saudi-arabia-fate-of-journalist-hamza-kashgari-hangs-in-the-balance/",
+    "male": "https://globalvoices.org/2012/02/12/thailand-reform-the-worlds-harshest-lese-majeste-law/"
+  },
+  {
+    "year": "2009",
+    "region": "East Asia",
+    "topic": "Digital Activism",
+    "female": "https://globalvoices.org/2009/06/04/united-states-journalists-to-stand-trial-in-north-korea/",
+    "male": "https://globalvoices.org/2009/06/05/myanmar-64-words-for-aung-san-suu-kyi/"
+  },
+  {
+    "year": "2013",
+    "region": "East Asia",
+    "topic": "Protest",
+    "female": "https://globalvoices.org/2013/04/01/al-jazeera-amplifying-gv-womens-voices/",
+    "male": "https://globalvoices.org/2013/03/31/religious-extremism-blamed-for-myanmar-riots/"
+  },
+  {
+    "year": "2012",
+    "region": "East Asia",
+    "topic": "Protest",
+    "female": "https://globalvoices.org/2012/01/18/global-online-community-protests-u-s-anti-piracy-bills/",
+    "male": "https://globalvoices.org/2012/01/23/indonesia%e2%80%99s-teenage-thief-and-%e2%80%98sandal-scandal%e2%80%99/"
+  },
+  {
+    "year": "2009",
+    "region": "East Asia",
+    "topic": "Human Rights",
+    "female": "https://globalvoices.org/2009/08/24/global-ramadan-mubarak/",
+    "male": "https://globalvoices.org/2009/08/18/cambodia%e2%80%99s-aids-colony/"
+  },
+  {
+    "year": "2009",
+    "region": "Iran",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2009/03/19/morocco-cutting-ties-with-iran/",
+    "male": "https://globalvoices.org/2009/04/17/global-recession-%e2%80%9cunderdevelopment-is-a-mixed-blessing%e2%80%9d/"
+  },
+  {
+    "year": "2009",
+    "region": "East Asia",
+    "topic": "History",
+    "female": "https://globalvoices.org/2009/05/10/global-happy-mothers-day/",
+    "male": "https://globalvoices.org/2009/06/14/cambodia-controversial-angkor-wat-lighting-project/"
+  },
+  {
+    "year": "2009",
+    "region": "Sub-Saharan Africa",
+    "topic": "Governance",
+    "female": "https://globalvoices.org/2009/08/20/mauritania-a-new-era/",
+    "male": "https://globalvoices.org/2009/08/21/zambia-reactions-to-chilubas-acquittal/"
+  },
+  {
+    "year": "2015",
+    "region": "Middle East & North Africa",
+    "topic": "Law",
+    "female": "https://globalvoices.org/2015/02/14/tragedy-in-chapel-hill-if-the-murderer-was-muslim-the-story-would-have-been-different/",
+    "male": "https://globalvoices.org/2015/02/15/emerging-threats-in-cybersecurity-legislation-in-africa/"
+  },
+  {
+    "year": "2008",
+    "region": "Sub-Saharan Africa",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2008/02/24/morocco-no-justice-for-fouad-mourtada/",
+    "male": "https://globalvoices.org/2008/02/18/zimbabwe-is-dr-simba-makoni-a-puppet/"
+  },
+  {
+    "year": "2010",
+    "region": "Sub-Saharan Africa",
+    "topic": "Media & Journalism",
+    "female": "https://globalvoices.org/2010/09/07/mena-voicing-support-for-bahraini-blogger-ali-abdulemam/",
+    "male": "https://globalvoices.org/2010/09/01/its-time-for-2010-south-african-blog-awards/"
+  },
+  {
+    "year": "2008",
+    "region": "Sub-Saharan Africa",
+    "topic": "Economics & Business",
+    "female": "https://globalvoices.org/2008/12/28/the-global-twittersphere-discusses-gaza/",
+    "male": "https://globalvoices.org/2008/12/20/adgator-africas-first-advertising-network-for-bloggers/"
+  },
+  {
+    "year": "2010",
+    "region": "Middle East & North Africa",
+    "topic": "Humor",
+    "female": "https://globalvoices.org/2010/09/28/egypt-the-inevitable-mubarak-photshopping-contest/",
+    "male": "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/"
+  },
+  {
+    "year": "2012",
+    "region": "Sub-Saharan Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/07/05/global-the-world-talks-back-to-nick-kristof/",
+    "male": "https://globalvoices.org/2012/07/17/kenya-mau-mau-freedom-fighters-take-battle-to-british-court/"
+  },
+  {
+    "year": "2012",
+    "region": "Middle East & North Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/03/15/syria-the-day-we-knew-what-it-meant-to-be-syrian/",
+    "male": "https://globalvoices.org/2012/02/28/africa-vote-for-the-most-influential-african-thinker-alive/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2010/03/01/chile-praise-for-earthquake-preparedness/",
+    "male": "https://globalvoices.org/2010/03/01/chile-tsunami-waves-strike-the-juan-fernandez-islands/"
+  },
+  {
+    "year": "2013",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2013/07/26/denouncing-abuses-via-social-networks-in-mexico-and-brazil/",
+    "male": "https://globalvoices.org/2013/07/26/finding-everything-and-anything-at-bolivias-16-de-julio-fair/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2010/12/29/latin-america-2010-in-review/",
+    "male": "https://globalvoices.org/2010/12/28/bolivia-government-ends-fuel-subsidies-protests-expected/"
+  },
+  {
+    "year": "2012",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/11/01/bolivian-radio-journalist-set-on-fire-in-yacuiba/",
+    "male": "https://globalvoices.org/2012/11/02/citizen-monitoring-in-nicaraguas-municipal-elections/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2010/03/02/chile-political-points-amidst-the-earthquake/",
+    "male": "https://globalvoices.org/2010/02/28/chile-the-legacy-of-the-1960-earthquake-in-valdivia/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2010/03/02/uruguay-jose-mujica-sworn-in-as-president/",
+    "male": "https://globalvoices.org/2010/02/27/chile-powerful-8-8-magnitude-earthquake-strikes-country/"
+  },
+  {
+    "year": "2010",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2010/05/20/uruguay-first-womant-municipal-intendent-in-montevideo/",
+    "male": "https://globalvoices.org/2010/05/17/chile-the-rebirth-after-the-earthquake-tragedy/"
+  },
+  {
+    "year": "2011",
+    "region": "Latin America",
+    "topic": "Protest",
+    "female": "https://globalvoices.org/2011/10/12/chile-education-reform-triumphs-in-unofficial-plebiscite/",
+    "male": "https://globalvoices.org/2011/10/16/bolivia-a-judicial-election-without-campaigning/"
+  },
+  {
+    "year": "2012",
+    "region": "Russia",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/08/23/maria-maria-acha-kutscher-perus-feminist-activist-artist/",
+    "male": "https://globalvoices.org/2012/08/13/russia-the-true-blasphemy-slavoj-zizek-on-pussy-riot/"
+  },
+  {
+    "year": "2010",
+    "region": "North America",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2010/11/12/blog-words-of-resistance-gives-voice-to-teens-from-small-town-in-mexico/",
+    "male": "https://globalvoices.org/2010/11/01/macedonia-tedxskopje-attracts-attention-online/"
+  },
+  {
+    "year": "2012",
+    "region": "United Kingdom",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/08/16/ecuador-grants-wikileaks-founder-julian-assange-asylum/",
+    "male": "https://globalvoices.org/2012/08/31/macedonia-demanding-triumphal-welcome-for-paralympics-champion/"
+  },
+  {
+    "year": "2013",
+    "region": "South Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2013/05/29/video-how-two-men-worlds-apart-fought-injustice-and-won/",
+    "male": "https://globalvoices.org/2013/05/01/africa-is-a-country-blog-challenges-wests-idea-of-africa/"
+  },
+  {
+    "year": "2013",
+    "region": "North America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2013/08/28/choosing-exile-over-break-up-us-citizens-follow-banned-spouses-abroad/",
+    "male": "https://globalvoices.org/2013/10/09/white-american-claims-to-be-kenyas-first-female-maasai-warrior/"
+  },
+  {
+    "year": "2009",
+    "region": "Latin America",
+    "topic": "Health",
+    "female": "https://globalvoices.org/2009/05/08/central-eastern-europe-swine-flu-aka-%e2%80%9ccalifornia-0409%e2%80%9d/",
+    "male": "https://globalvoices.org/2009/05/04/americas-region-responds-to-the-h1n1-virus/"
+  },
+  {
+    "year": "2007",
+    "region": "Latin America",
+    "topic": "Migration & Immigration",
+    "female": "https://globalvoices.org/2007/11/03/russia-bloggers-perspectives-on-xenophobia/",
+    "male": "https://globalvoices.org/2007/10/29/ecuador-immigrant-girl-attacked-on-barcelona-train/"
+  },
+  {
+    "year": "2006",
+    "region": "Latin America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2006/10/04/russia-georgia-unfriendly-relationship/",
+    "male": "https://globalvoices.org/2006/09/28/the-week-that-was-bolivian-blogs-46/"
+  },
+  {
+    "year": "2006",
+    "region": "Latin America",
+    "topic": "Arts & Culture",
+    "female": "https://globalvoices.org/2006/04/11/ukraine-promoting-books-in-ukrainian/",
+    "male": "https://globalvoices.org/2006/03/05/the-week-that-was-bolivian-blogs-19/"
+  },
+  {
+    "year": "2008",
+    "region": "Latin America",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2008/12/24/russia-serbia-gazprom-nis-and-gas-prices/",
+    "male": "https://globalvoices.org/2008/10/21/bolivia-pro-government-march-arrives-to-la-paz/"
+  },
+  {
+    "year": "2012",
+    "region": "Latin America",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/10/07/russia-crowdmapping-corruption-with-bribr-mobile-app/",
+    "male": "https://globalvoices.org/2012/07/19/paraguay-from-forced-labor-to-indigenous-leader/"
+  },
+  {
+    "year": "2009",
+    "region": "Central Asia & Caucasus",
+    "topic": "Technology",
+    "female": "https://globalvoices.org/2009/08/09/georgia-russia-cyber-attacks-on-blogger-cyxymu/",
+    "male": "https://globalvoices.org/2009/12/01/mongolia-climate-change-affecting-nomadic-way-of-life/"
+  },
+  {
+    "year": "2009",
+    "region": "Western Europe",
+    "topic": "Media & Journalism",
+    "female": "https://globalvoices.org/2009/05/12/russia-translation-of-baymurat-story/",
+    "male": "https://globalvoices.org/2009/01/14/spain-global-voices-lingua-partner-nominated-for-web-award/"
+  },
+  {
+    "year": "2009",
+    "region": "Eastern & Central Europe",
+    "topic": "Digital Activism",
+    "female": "https://globalvoices.org/2009/04/09/moldova-a-review-of-blog-coverage/",
+    "male": "https://globalvoices.org/2009/04/09/macedonia-facebook-removes-ministry-of-the-interiors-personal-profile/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/02/29/russia-an-overview-of-the-pre-election-anglophone-blogging/",
+    "male": "https://globalvoices.org/2012/02/29/macedonia-skopjes-pollution-monitoring-saga-continues/"
+  },
+  {
+    "year": "2013",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2013/03/28/facebook-removes-serbian-anti-fascist-poster/",
+    "male": "https://globalvoices.org/2013/03/28/editor-of-macedonian-independent-newspaper-found-dead/"
+  },
+  {
+    "year": "2008",
+    "region": "Eastern & Central Europe",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2008/05/22/moldova-turkey-natalya-morars-istanbul-airport-adventure/",
+    "male": "https://globalvoices.org/2008/05/23/macedonia-use-of-new-media-in-election-campaign/"
+  },
+  {
+    "year": "2010",
+    "region": "Eastern & Central Europe",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2010/03/16/latvia-all-march-16-rallies-banned/",
+    "male": "https://globalvoices.org/2010/03/17/macedonia-international-womens-day-in-the-blogosphere/"
+  },
+  {
+    "year": "2010",
+    "region": "Eastern & Central Europe",
+    "topic": "Digital Activism",
+    "female": "https://globalvoices.org/2010/03/19/belarus-blogger-attempts-to-run-internet-election-campaign/",
+    "male": "https://globalvoices.org/2010/03/20/macedonia-if-there-was-no-internet/"
+  },
+  {
+    "year": "2010",
+    "region": "Eastern & Central Europe",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2010/04/05/russia-reflections-on-the-subway-bombings-and-politics/",
+    "male": "https://globalvoices.org/2010/04/04/the-balkans-similarities-between-facebook-and-communist-party-of-yugoslavia/"
+  },
+  {
+    "year": "2011",
+    "region": "Eastern & Central Europe",
+    "topic": "Human Rights",
+    "female": "https://globalvoices.org/2011/06/23/macedonia-how-the-protests-started/",
+    "male": "https://globalvoices.org/2011/06/24/macedonia-mk-twitter-republic/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/07/17/ukraine-ukrainian-wikipedias-traffic-hiked-as-russian-wikipedia-striked/",
+    "male": "https://globalvoices.org/2012/07/17/russia-a-law-to-regulate-volunteer-efforts/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/07/31/ukraine-russia-olympic-athletes-birthplace-controversy/",
+    "male": "https://globalvoices.org/2012/07/31/russia-the-mating-rituals-of-bloggers-governors/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/08/14/ukraine-authorities-shut-down-bittorrent-tracker-demonoid/",
+    "male": "https://globalvoices.org/2012/08/14/russia-moscows-intelligentsia-on-trial-in-tver/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/09/16/ukraine-ashes-of-the-freedom-of-speech/",
+    "male": "https://globalvoices.org/2012/09/16/russia-forecasts-for-the-protest-movements-elections/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/09/29/ukraine-protesting-the-controversial-defamation-bill/",
+    "male": "https://globalvoices.org/2012/09/29/russia-nations-top-blogger-headed-to-prison/"
+  },
+  {
+    "year": "2012",
+    "region": "Eastern & Central Europe",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/12/04/slovenias-new-president-elected-amidst-anti-corruption-protests/",
+    "male": "https://globalvoices.org/2012/12/04/remembering-the-night-the-russian-opposition-would-prefer-to-forget/"
+  },
+  {
+    "year": "2013",
+    "region": "Eastern & Central Europe",
+    "topic": "Law",
+    "female": "https://globalvoices.org/2013/02/08/protesting-cyrillic-collectivising-guilt-in-croatia/",
+    "male": "https://globalvoices.org/2013/02/08/blogging-platform-lj-rossia-org-lands-on-runet-blacklist-for-pedophiles-guide-translation/"
+  },
+  {
+    "year": "2008",
+    "region": "East Asia",
+    "topic": "Politics",
+    "female": "https://globalvoices.org/2008/01/14/bosnia-herzegovina-east-timor-a-comparison/",
+    "male": "https://globalvoices.org/2008/01/21/philippines-early-campaigning-for-2010-polls/"
+  },
+  {
+    "year": "2012",
+    "region": "Sub-Saharan Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/11/13/self-defence-is-no-offence-nigerian-student-on-trial-in-ukraine/",
+    "male": "https://globalvoices.org/2012/11/17/sierra-leone-mapping-out-real-time-election-data/"
+  },
+  {
+    "year": "2012",
+    "region": "Sub-Saharan Africa",
+    "topic": "Citizen Media",
+    "female": "https://globalvoices.org/2012/03/27/russia-kenyans-at-pro-putin-rally-identified-as-moscow-circus-acrobats/",
+    "male": "https://globalvoices.org/2012/03/21/uganda-kony-2012-video-response-from-ugandan-prime-minister/"
+  },
+  {
+    "year": "2013",
+    "region": "Western Europe",
+    "topic": "International Relations",
+    "female": "https://globalvoices.org/2013/03/20/suitcase-mood-why-ukrainians-are-moving-abroad/",
+    "male": "https://globalvoices.org/2013/06/19/an-open-letter-to-the-cultural-foundation-of-the-republic-of-germany/"
+  }
+]
