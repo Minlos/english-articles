@@ -43,3 +43,20 @@ for name,total in [('Hansard-rates',906),('Essays',15551),('blogs',469607),('pil
             assert all(int(r['weight'])==expected for r in c.values())
         assert [sum(int(c[g]['units']) for c in strata.values()) for g in 'FM']==[4404,4011]
         assert [round(x,1) for x in gaps(rows)[1:]]==[-12.7,-16.8,-9.3,-3.7]
+
+from math import comb
+for source,count in [('reddit',1308250),('facebook_congress',492809),('fitocracy',262366),('fit-clean',205774)]:
+    rows=list(csv.DictReader(open('rtgender/'+source+'-matched.csv')))
+    assert sum(int(r['posts']) for r in rows)==count
+    def rate(g,k):
+        group=[r for r in rows if r['gender']==g]
+        return sum(float(r[k])*int(r['weight']) for r in group)/sum(int(r['weight']) for r in group)
+    print(source,[round(100*(rate('W',k)/rate('M',k)-1),2) for k in ['articles','the','a_an']])
+    if source=='reddit':
+        diffs=defaultdict(float)
+        for r in rows:diffs[r['context']]+=int(r['weight'])*float(r['articles'])*(1 if r['gender']=='W' else -1)
+        assert len(diffs)==85 and sum(v<0 for v in diffs.values())==72
+for n in (3,8,9,10):
+    for misses in (1,0):
+        p=sum(comb(n,k) for k in range(misses+1))/2**n
+        print(n-misses,n,'one-sided',p,'two-sided',2*p,'Bonferroni',min(1,6*p))
