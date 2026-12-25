@@ -8,7 +8,7 @@ root=Path('/tmp/articles3')
 csv.field_size_limit(2**30)
 sha={'fitocracy':'598a2ec7ec6848499e29a3b6e4711bbda8193c265b971c6836122361cc2d21ad','facebook_congress':'36c944bc630dc2b7d13bd231d6afa1bdbf3e7d228e561e0b1bfff92b45ceb40f','reddit':'a4b38460ef57f2ded0261d4612fb3b0925df8582e5b56196e0827fdd30154139'}
 metrics=['articles','the','a_an','I_me_my','words_sentence']
-def load(name,clean=False):
+def load(name,clean=False,subtract=False):
     path=root/(name+'.csv')
     with path.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==sha[name]
     seen=set()
@@ -34,6 +34,7 @@ def load(name,clean=False):
             v=cells[kind,bucket].setdefault(u,[0]*6)
             a=tokens.count('a')+tokens.count('an')
             t=tokens.count('the')
+            if subtract and tokens[:3]==["just","joined","the"]:t-=1
             p=sum(tokens.count(x) for x in ('i','me','my'))
             ns=sum(bool(WORD.search(x)) for x in SENTENCE_BREAK.split(text))
             for j,x in enumerate((1,1000*(t+a)/n,1000*t/n,1000*a/n,1000*p/n,n/ns)):v[j]+=x
